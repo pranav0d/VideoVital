@@ -138,6 +138,5 @@ The app is a single `MainActivity.kt` that builds its entire UI programmatically
 Vitals and expression measurement powered by the PresageTech SmartSpectra SDK.
 Sample videos are sourced from public, openly licensed test content.
 
-## License
-
-Add your chosen license here.
+## Video
+https://www.youtube.com/shorts/NF8YN6BT-Zo
