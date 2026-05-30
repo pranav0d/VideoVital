@@ -139,4 +139,4 @@ Vitals and expression measurement powered by the PresageTech SmartSpectra SDK.
 Sample videos are sourced from public, openly licensed test content.
 
 ## Video
-https://www.youtube.com/shorts/NF8YN6BT-Zo
+https://www.youtube.com/watch?v=NF8YN6BT-Zo
