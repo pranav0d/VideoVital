@@ -1,4 +1,4 @@
-# CoolVitals — Video Reaction Tracker
+# VideoVitals — Video Reaction Tracker
 
 An Android app that plays a video while measuring the viewer's physiological and
 emotional response with the [PresageTech SmartSpectra](https://physiology.presagetech.com/)
